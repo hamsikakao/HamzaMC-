@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160d2b">
+  <meta name="description" content="HamzaMC resmi sunucu sitesi. Oyna, sohbet et, eğlen!">
+  <title>HamzaMC | Resmî Sunucu</title>
+  <style>
+    :root{--bg:#0b0714;--panel:#171027;--panel2:#21163a;--purple:#9b5cff;--pink:#d56cff;--text:#f7f1ff;--muted:#c5b6d9;--line:#39265a}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 50% -10%,#392064 0%,#160d2b 38%,var(--bg) 75%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#0d0819eF;border-bottom:1px solid #39265a;backdrop-filter:blur(12px)}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:1000;font-size:1.35rem;letter-spacing:1px}.brand span{color:var(--pink)}
+    .links{display:flex;gap:22px;color:var(--muted);font-size:.95rem}.links a:hover{color:white}
+    .menu{display:none;background:var(--panel2);border:1px solid var(--line);color:white;border-radius:10px;padding:8px 12px}
+    .hero{padding:82px 0 70px;text-align:center;position:relative;overflow:hidden}
+    .eyebrow{display:inline-block;border:1px solid #7046a8;background:#24143c;padding:7px 13px;border-radius:99px;color:#e3c9ff;font-size:.82rem}
+    h1{font-size:clamp(3rem,9vw,6.6rem);line-height:.98;margin:22px 0 12px;font-weight:1000;letter-spacing:-3px;text-shadow:0 5px 0 #44216d,0 0 34px #a24dff77}
+    h1 span{color:#c28cff}.lead{max-width:620px;margin:0 auto;color:var(--muted);font-size:1.12rem;line-height:1.7}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:12px;font-weight:800;border:1px solid #8554c5;background:linear-gradient(135deg,#a65cff,#7035c5);box-shadow:0 8px 28px #8e42ed38}
+    .btn.secondary{background:#211735;border-color:#4b356b;box-shadow:none}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+    .pixel-scene{height:180px;max-width:760px;margin:55px auto 0;position:relative;border:1px solid #563783;border-radius:20px;overflow:hidden;background:linear-gradient(#25164b 0%,#3c2168 58%,#171027 59%);box-shadow:0 20px 70px #0008}
+    .moon{position:absolute;right:12%;top:23px;width:58px;height:58px;background:#eadcff;box-shadow:0 0 28px #d9b4ff;border-radius:4px}
+    .mountain{position:absolute;bottom:0;width:0;height:0;border-left:170px solid transparent;border-right:170px solid transparent;border-bottom:125px solid #26153e}
+    .m1{left:5%}.m2{right:4%;border-bottom-color:#321b51}
+    .castle{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:170px;height:100px;background:#4b3670;border:5px solid #241438;box-shadow:inset 0 0 0 5px #7655a0}
+    .tower{position:absolute;bottom:70px;width:42px;height:75px;background:#654b8d;border:5px solid #241438}.tower:before{content:"";position:absolute;top:-25px;left:-5px;border-left:21px solid transparent;border-right:21px solid transparent;border-bottom:25px solid #a36be4}
+    .t1{left:-36px}.t2{right:-36px}.gate{position:absolute;bottom:0;left:61px;width:42px;height:65px;background:#160d2b;border:4px solid #a16ad5;border-bottom:0;border-radius:22px 22px 0 0}.window{position:absolute;top:22px;left:67px;width:28px;height:28px;background:#c78aff;box-shadow:0 0 20px #c78aff}
+    section{padding:48px 0}.section-title{text-align:center;font-size:2rem;margin:0 0 10px}.section-sub{text-align:center;color:var(--muted);margin:0 auto 28px;max-width:620px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#211638,#130d20);border:1px solid var(--line);border-radius:17px;padding:22px;min-height:155px}.icon{font-size:1.8rem}.card h3{margin:10px 0 6px}.card p{margin:0;color:var(--muted);line-height:1.55}
+    .join{background:linear-gradient(135deg,#24143d,#140d22);border:1px solid #5b3b85;border-radius:22px;padding:32px;text-align:center}
+    .join p{color:var(--muted);line-height:1.6}.notice{font-size:.85rem;color:#cbb9df}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#a998bd;font-size:.9rem;text-align:center}
+    @media(max-width:700px){.links{display:none;position:absolute;top:70px;left:0;right:0;background:#100a1d;padding:18px 4%;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.hero{padding-top:62px}h1{letter-spacing:-1px}.pixel-scene{height:150px}.mountain{transform:scale(.75);transform-origin:bottom}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#anasayfa">HAMZA<span>MC</span> 👑</a>
+      <button class="menu" id="menuBtn" aria-label="Menüyü aç">☰</button>
+      <div class="links" id="navLinks">
+        <a href="#hakkimizda">Hakkımızda</a><a href="#ozellikler">Özellikler</a><a href="#katil">Katıl</a><a href="projeler.html">Projelerim</a><a href="#duyurular">Duyurular</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero wrap" id="anasayfa">
+    <div class="eyebrow">💜 HAMZAMC RESMÎ SUNUCU SİTESİ</div>
+    <h1>HAMZA<span>MC</span></h1>
+    <p class="lead">Macera burada başlıyor! Arkadaşlarınla oyna, yeni insanlarla tanış ve HamzaMC dünyasında kendi hikâyeni yaz.</p>
+    <div class="actions">
+      <a class="btn" href="https://discord.gg/tU24MY9xQ" target="_blank" rel="noopener noreferrer">Discord'a Katıl</a>
+      <a class="btn secondary" href="#hakkimizda">Sunucuyu Keşfet</a>
+    </div>
+    <div class="pixel-scene" aria-label="Mor gökyüzü altında blok tarzı kale görseli">
+      <div class="moon"></div><div class="mountain m1"></div><div class="mountain m2"></div>
+      <div class="castle"><div class="tower t1"></div><div class="tower t2"></div><div class="window"></div><div class="gate"></div></div>
+    </div>
+  </section>
+  <section class="wrap" id="hakkimizda">
+    <h2 class="section-title">HamzaMC'ye hoş geldin!</h2>
+    <p class="section-sub">HamzaMC, oyuncuların bir araya gelip eğlenmesi için hazırlanan bir Minecraft topluluğudur.</p>
+  </section>
+  <section class="wrap" id="ozellikler">
+    <h2 class="section-title">Sunucuda seni neler bekliyor?</h2>
+    <p class="section-sub">Bu alanları sunucunun gerçek özellikleri kesinleşince güncelleyebiliriz.</p>
+    <div class="grid">
+      <article class="card"><div class="icon">⚔️</div><h3>Macera</h3><p>Yeni dünyaları keşfet, arkadaşlarınla maceralara atıl.</p></article>
+      <article class="card"><div class="icon">🤝</div><h3>Topluluk</h3><p>Discord üzerinden oyuncularla sohbet et ve etkinlikleri takip et.</p></article>
+      <article class="card"><div class="icon">🏆</div><h3>Etkinlikler</h3><p>Yaklaşan etkinlikler ve sunucu haberleri burada paylaşılacak.</p></article>
+    </div>
+  </section>
+  <section class="wrap" id="katil">
+    <div class="join">
+      <div class="eyebrow">TOPLULUĞA KATIL</div>
+      <h2 class="section-title" style="margin-top:16px">HamzaMC seni bekliyor!</h2>
+      <p>Discord davet bağlantısı ve Minecraft sunucu adresi eklendiğinde buradan katılabileceksin.</p>
+      <div class="actions">
+        <a class="btn" href="https://discord.gg/tU24MY9xQ" target="_blank" rel="noopener noreferrer">Discord'a Katıl</a>
+        <a class="btn secondary" href="#katil" aria-label="Sunucu adresi henüz eklenmedi">IP yakında açıklanacak</a>
+      </div>
+      <p class="notice">Minecraft sunucu IP/port bilgisi açıklandığında buraya eklenecek.</p>
+    </div>
+  </section>
+  <section class="wrap" id="duyurular">
+    <h2 class="section-title">Duyurular</h2>
+    <p class="section-sub">Yeni haberler ve açılış tarihi burada yayınlanacak. Takipte kal!</p>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 HamzaMC. Tüm hakları saklıdır. <br>Bu, topluluk için hazırlanmış bağımsız bir Minecraft sunucu sitesidir.</div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+</script>
+</body>
+</html>
